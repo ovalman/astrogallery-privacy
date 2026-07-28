@@ -1,0 +1,1 @@
+# astrogallery-privacy
